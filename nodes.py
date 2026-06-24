@@ -2473,6 +2473,7 @@ async def init_builtin_extra_nodes():
         "nodes_gaussian_splat.py",
         "nodes_triposplat.py",
         "nodes_depth_anything_3.py",
+        "nodes_sam3d_body.py",
     ]
 
     import_failed = []
